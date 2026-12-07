@@ -1,33 +1,61 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Sarah Cohen - Personal Projects</title>
-    <link rel="stylesheet" href="../Assets/CSS/mystyle.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarah Cohen - Projects</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="Assets/CSS/mystyle_bootstrap.css">
 </head>
 <body>
-
-    <h1>Personal Projects</h1>
-
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="cv.html">CV</a> |
-        <a href="events.html">Event Organization</a> |
-        <a href="projects.html">Personal Projects</a> |
-        <a href="contact.html">Contact</a>
-    </nav>
-
-    <h2>Music</h2>
-    <p>Examples of my music projects.</p>
-
-    <h2>Visual Art</h2>
-    <p>Examples of my artwork.</p>
-
-    <h2>Video</h2>
-    <p>Examples of my video projects.</p>
-
-    <h2>Writing</h2>
-    <p>Examples of my writing.</p>
-
+  <nav class="navbar navbar-expand-lg site-nav" data-bs-theme="dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Sarah Cohen</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link active" href="projects.html" aria-current="page">Projects</a></li><li class="nav-item"><a class="nav-link" href="cv.html">CV</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul></div>
+    </div>
+  </nav>
+  <main class="page">
+    <div class="page-intro">
+      <h1>Projects</h1>
+      <p class="lead">Event flyers I've designed for the Friday Concert Series and other shows.</p>
+    </div>
+    <div id="flyers" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators"><button type="button" data-bs-target="#flyers" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Flyer 1"></button><button type="button" data-bs-target="#flyers" data-bs-slide-to="1" aria-label="Flyer 2"></button><button type="button" data-bs-target="#flyers" data-bs-slide-to="2" aria-label="Flyer 3"></button><button type="button" data-bs-target="#flyers" data-bs-slide-to="3" aria-label="Flyer 4"></button><button type="button" data-bs-target="#flyers" data-bs-slide-to="4" aria-label="Flyer 5"></button></div>
+      <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="5000">
+          <img src="Assets/Images/IMG_3147.jpg" alt="Get Deep: Friday Concert Series, May flyer">
+          <div class="carousel-caption"><p class="mb-0 mx-auto">Get Deep: Friday Concert Series, May</p></div>
+        </div>
+        <div class="carousel-item" data-bs-interval="5000">
+          <img src="Assets/Images/IMG_3148.jpg" alt="Friday Concert Series, April flyer">
+          <div class="carousel-caption"><p class="mb-0 mx-auto">Friday Concert Series, April</p></div>
+        </div>
+        <div class="carousel-item" data-bs-interval="5000">
+          <img src="Assets/Images/IMG_3149.jpg" alt="Friday Concert Series, February flyer">
+          <div class="carousel-caption"><p class="mb-0 mx-auto">Friday Concert Series, February</p></div>
+        </div>
+        <div class="carousel-item" data-bs-interval="5000">
+          <img src="Assets/Images/IMG_3150.jpg" alt="Friday Concert Series, March flyer">
+          <div class="carousel-caption"><p class="mb-0 mx-auto">Friday Concert Series, March</p></div>
+        </div>
+        <div class="carousel-item" data-bs-interval="5000">
+          <img src="Assets/Images/IMG_3151.jpg" alt="MAL Dept. Presents: Experimental Music, December flyer">
+          <div class="carousel-caption"><p class="mb-0 mx-auto">MAL Dept. Presents: Experimental Music, December</p></div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#flyers" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#flyers" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span></button>
+    </div>
+    <h2 class="mb-3">More work</h2>
+    <div class="work-list">
+      <div><h3>Music</h3><p>Examples of my music projects.</p></div>
+      <div><h3>Visual art</h3><p>Examples of my artwork.</p></div>
+      <div><h3>Video</h3><p>Examples of my video projects.</p></div>
+      <div><h3>Writing</h3><p>Examples of my writing.</p></div>
+    </div>
+  </main>
+  <footer>&copy; 2026 Sarah Cohen</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 </body>
 </html>
