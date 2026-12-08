@@ -1,12 +1,12 @@
 /* mystyle_bootstrap.css — purple & black theme. Load AFTER Bootstrap. Edit the colors below. */
-@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Jost:wght@300;400&display=swap");
 
 :root {
   --ink: #09060f;          /* page background */
   --panel: #130c20;        /* cards, navbar, form */
   --line: #2d1f47;         /* borders */
-  --violet: #625288;       /* buttons, focus */
-  --violet-deep: #94c9bb;  /* button hover */
+  --violet: #8b5cf6;       /* buttons, focus */
+  --violet-deep: #6d28d9;  /* button hover */
   --orchid: #d58cff;       /* headings, accents */
   --text: #e9e1f7;
   --muted: #a798c4;
@@ -26,8 +26,8 @@ body {
   background: var(--ink);
   color: var(--text);
 }
-h1, h2, h3, h4, h5 { font-family: "Fraunces", Georgia, serif; font-weight: 600; color: var(--orchid); line-height: 1.15; }
-h1 { font-size: clamp(2.6rem, 7vw, 4.6rem); letter-spacing: -0.02em; }
+h1, h2, h3, h4, h5 { font-family: "Jost", "Helvetica Neue", Arial, sans-serif; font-weight: 400; color: var(--orchid); line-height: 1.15; letter-spacing: .02em; }
+h1 { font-size: clamp(2.6rem, 7vw, 4.6rem); font-weight: 300; letter-spacing: .04em; color: #fff; }
 h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); }
 p { max-width: 62ch; }
 a { text-underline-offset: 3px; }
@@ -35,7 +35,7 @@ a { text-underline-offset: 3px; }
 
 /* Navbar */
 .site-nav { background: var(--panel); border-bottom: 1px solid var(--line); }
-.site-nav .navbar-brand { font-family: "Fraunces", serif; font-size: 1.35rem; color: #fff; }
+.site-nav .navbar-brand { font-family: "Jost", "Helvetica Neue", Arial, sans-serif; font-weight: 400; letter-spacing: .06em; font-size: 1.35rem; color: #fff; }
 .site-nav .nav-link { color: var(--muted); padding: .5rem 1rem; border-radius: 999px; }
 .site-nav .nav-link:hover { color: #fff; }
 .site-nav .nav-link.active { color: #fff; background: var(--violet-deep); }
@@ -47,6 +47,7 @@ a { text-underline-offset: 3px; }
 
 /* Home */
 .hero { display: grid; gap: 3rem; align-items: center; grid-template-columns: 1.2fr 1fr; margin-bottom: 4.5rem; }
+.hero h1 { font-size: clamp(2.8rem, 8vw, 5.2rem); margin-bottom: 1.25rem; }
 .hero img { width: 100%; border-radius: 6px; border: 1px solid var(--line); box-shadow: 14px 14px 0 var(--violet-deep); }
 .link-card { display: block; height: 100%; padding: 1.5rem; background: var(--panel); border: 1px solid var(--line);
   border-radius: 6px; color: var(--text); text-decoration: none; transition: border-color .2s, transform .2s; }
@@ -68,9 +69,12 @@ a { text-underline-offset: 3px; }
 .carousel-indicators { margin-bottom: .9rem; }
 .carousel-indicators [data-bs-target] { background-color: var(--orchid); width: 10px; height: 10px; border-radius: 50%; }
 
-/* Videos (portrait clips, side by side) */
-.video-row { display: grid; grid-template-columns: repeat(2, minmax(0, 360px)); gap: 1.5rem; justify-content: center; margin-bottom: 4rem; }
-.video-row video { width: 100%; aspect-ratio: 9 / 16; background: #000; border: 1px solid var(--line); border-radius: 6px; }
+/* Video carousel (mixed portrait/landscape clips) */
+.video-carousel { max-width: 720px; }
+.video-carousel video { display: block; width: 100%; height: min(70vh, 560px); object-fit: contain; background: #000; }
+.video-carousel .carousel-control-prev, .video-carousel .carousel-control-next {
+  top: 50%; bottom: auto; width: 3rem; height: 3rem; margin: 0 .6rem; transform: translateY(-50%);
+  background: rgba(9, 6, 15, .65); border-radius: 50%; opacity: .9; }
 
 /* More work */
 .work-list { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }

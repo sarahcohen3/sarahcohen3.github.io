@@ -8,6 +8,9 @@
   <link rel="stylesheet" href="Assets/CSS/mystyle_bootstrap.css">
 </head>
 <body>
+
+<! -- Navbar -->
+
   <nav class="navbar navbar-expand-lg site-nav" data-bs-theme="dark">
     <div class="container">
       <a class="navbar-brand" href="index.html">Sarah Cohen</a>
@@ -20,42 +23,74 @@
       <h1>Projects</h1>
       <p class="lead">Event flyers I've designed for the Friday Concert Series and other shows.</p>
     </div>
+
+<! -- Flyer Carousel -->
+
     <div id="flyers" class="carousel slide" data-bs-ride="carousel">
       <div class="carousel-indicators"><button type="button" data-bs-target="#flyers" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Flyer 1"></button><button type="button" data-bs-target="#flyers" data-bs-slide-to="1" aria-label="Flyer 2"></button><button type="button" data-bs-target="#flyers" data-bs-slide-to="2" aria-label="Flyer 3"></button><button type="button" data-bs-target="#flyers" data-bs-slide-to="3" aria-label="Flyer 4"></button><button type="button" data-bs-target="#flyers" data-bs-slide-to="4" aria-label="Flyer 5"></button></div>
       <div class="carousel-inner">
         <div class="carousel-item active" data-bs-interval="5000">
-          <img src="Assets/Images/IMG_3147.jpg" alt="Get Deep: Friday Concert Series, May flyer">
+          <img src="Assets/Images/IMG_3147.jpg" alt="Flyer for Get Deep: Friday Concert Series, May. Features an underwater scene of a futuristic building with people inside. Flyer reads 5/2 Chandra, 5/9 Kitchen, 5/16 Blake Pruneau, 5/23 Tazeen Ayub and 5/30 Panto Collapsar.">
           <div class="carousel-caption"><p class="mb-0 mx-auto">Get Deep: Friday Concert Series, May</p></div>
         </div>
         <div class="carousel-item" data-bs-interval="5000">
-          <img src="Assets/Images/IMG_3148.jpg" alt="Friday Concert Series, April flyer">
+          <img src="Assets/Images/IMG_3148.jpg" alt="Flyer for Friday Concert Series, April. Features two Elephants wearing headphones in a frame surrounded by a spiral background featuring a figure with a kalimba on its chest and two hands with sheet music on them surrounding the performers names. Performers listed are 4/4 dom shbeats, 4/11 Electronic Music Ensemble of Wayne State, 4/18 CLOSED and 4/25 Aya Sekine.">
           <div class="carousel-caption"><p class="mb-0 mx-auto">Friday Concert Series, April</p></div>
         </div>
         <div class="carousel-item" data-bs-interval="5000">
-          <img src="Assets/Images/IMG_3149.jpg" alt="Friday Concert Series, February flyer">
+          <img src="Assets/Images/IMG_3149.jpg" alt="Flyer for Friday Concert Series, February. Features a large floating white mushroom in a stone arch way. Names of performers are Indira Edwards on February 7th, Justice on February 14th, Anjelic on February 21st and Jienan Yuan on February 28th.">
           <div class="carousel-caption"><p class="mb-0 mx-auto">Friday Concert Series, February</p></div>
         </div>
         <div class="carousel-item" data-bs-interval="5000">
-          <img src="Assets/Images/IMG_3150.jpg" alt="Friday Concert Series, March flyer">
+          <img src="Assets/Images/IMG_3150.jpg" alt="Flyer for Friday Concert Series, March. Features a spiral staircase with a polar bear laying at the bottom in a pool of water. Names of performers listed are Shireen M. on 3/7, Otodojo on 3/14, Na Bonsai on 3/21 and Conor Lynch on 3/28.">
           <div class="carousel-caption"><p class="mb-0 mx-auto">Friday Concert Series, March</p></div>
         </div>
         <div class="carousel-item" data-bs-interval="5000">
-          <img src="Assets/Images/IMG_3151.jpg" alt="MAL Dept. Presents: Experimental Music, December flyer">
+          <img src="Assets/Images/IMG_3151.jpg" alt="Flyer for MAL Dept. Presents: Experimental Music. Flyer features men sitting at desks wearing white lab suits operating vintage machinery in a sterile environment. Flyer features peformers Wyatt Thiry on December 6th @ 4-5:30pm, Astronomy Class December 13th @ 4-5:30pm, Sean Monoghan on December 20th @ 4-5:30pm and Tonos on December27th @ 4-5:30pm.">
           <div class="carousel-caption"><p class="mb-0 mx-auto">MAL Dept. Presents: Experimental Music, December</p></div>
         </div>
       </div>
       <button class="carousel-control-prev" type="button" data-bs-target="#flyers" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span></button>
       <button class="carousel-control-next" type="button" data-bs-target="#flyers" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span></button>
     </div>
+
+<! -- Library Music Performances -->
+
     <h2 class="mb-3">Library Music Performances</h2>
-    <div class="video-row">
-      <video controls preload="metadata" playsinline aria-label="Library music performance, video 1">
-        <source src="Assets/Videos/library-performance-1.mp4" type="video/mp4">
-      </video>
-      <video controls preload="metadata" playsinline aria-label="Library music performance, video 2">
-        <source src="Assets/Videos/library-performance-2.mp4" type="video/mp4">
-      </video>
+    <div id="videos" class="carousel slide video-carousel" data-bs-touch="false" data-bs-interval="false">
+      <div class="carousel-indicators"><button type="button" data-bs-target="#videos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Video 1"></button><button type="button" data-bs-target="#videos" data-bs-slide-to="1" aria-label="Video 2"></button><button type="button" data-bs-target="#videos" data-bs-slide-to="2" aria-label="Video 3"></button><button type="button" data-bs-target="#videos" data-bs-slide-to="3" aria-label="Video 4"></button></div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <video controls preload="metadata" playsinline aria-label="sitar and tabla performance in the library reading room">
+            <source src="Assets/Videos/library-performance-3.mp4" type="video/mp4" alt="J.J. Gregg and Pavan Kanekal playing sitar and tabla in front of the bookshelves.">
+          </video>
+          <div class="carousel-caption"><p class="mb-0 mx-auto">J.J. Gregg and Pavan Kanekal playing sitar and tabla in front of the bookshelves.</p></div>
+        </div>
+        <div class="carousel-item">
+          <video controls preload="metadata" playsinline aria-label="performance in the library's grand hall">
+            <source src="Assets/Videos/library-performance-1.mp4" type="video/mp4" alt="C/A/L/M - A 5-hour event which took place this last Saturday at the Adam Strohm Hall at the Detroit Public Library.">
+          </video>
+          <div class="carousel-caption"><p class="mb-0 mx-auto">C/A/L/M - A 5-hour event which took place this last Saturday at the Adam Strohm Hall at the Detroit Public Library.</p></div>
+        </div>
+        <div class="carousel-item">
+          <video controls preload="metadata" playsinline aria-label="band performing in a dim library room">
+            <source src="Assets/Videos/library-performance-4.mp4" type="video/mp4" alt="A band plays in a dim library room while people watch from the shadows.">
+          </video>
+          <div class="carousel-caption"><p class="mb-0 mx-auto">A band plays in a dim library room while people watch from the shadows.</p></div>
+        </div>
+        <div class="carousel-item">
+          <video controls preload="metadata" playsinline aria-label="guitarist performing between card-catalog cabinets">
+            <source src="Assets/Videos/library-performance-2.mp4" type="video/mp4" alt="Jesse Joe Hoffman playing guitar between card-catalog cabinets.">
+          </video>
+          <div class="carousel-caption"><p class="mb-0 mx-auto">Jesse Joe Hoffman playing guitar between card-catalog cabinets.</p></div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#videos" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous video</span></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#videos" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next video</span></button>
     </div>
+
+    <! -- More Work -->
+
     <h2 class="mb-3">More work</h2>
     <div class="work-list">
       <div><h3>Music</h3><p>Listen to <a href="https://holdme313.bandcamp.com/album/pssssssp" target="_blank" rel="noopener">pssssssp on Bandcamp</a>.</p></div>
@@ -66,5 +101,11 @@
   </main>
   <footer>&copy; 2026 Sarah Cohen</footer>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+  <script>
+    // Pause any playing video when the carousel moves to another one
+    document.getElementById("videos").addEventListener("slide.bs.carousel", function () {
+      this.querySelectorAll("video").forEach(function (v) { v.pause(); });
+    });
+  </script>
 </body>
 </html>
