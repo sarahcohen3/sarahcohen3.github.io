@@ -5,8 +5,8 @@
   --ink: #09060f;          /* page background */
   --panel: #130c20;        /* cards, navbar, form */
   --line: #2d1f47;         /* borders */
-  --violet: #8b5cf6;       /* buttons, focus */
-  --violet-deep: #6d28d9;  /* button hover */
+  --violet: #625288;       /* buttons, focus */
+  --violet-deep: #94c9bb;  /* button hover */
   --orchid: #d58cff;       /* headings, accents */
   --text: #e9e1f7;
   --muted: #a798c4;
@@ -67,6 +67,10 @@ a { text-underline-offset: 3px; }
 .carousel-caption { position: static; padding: 1rem 1rem 3rem; color: var(--text); }
 .carousel-indicators { margin-bottom: .9rem; }
 .carousel-indicators [data-bs-target] { background-color: var(--orchid); width: 10px; height: 10px; border-radius: 50%; }
+
+/* Videos (portrait clips, side by side) */
+.video-row { display: grid; grid-template-columns: repeat(2, minmax(0, 360px)); gap: 1.5rem; justify-content: center; margin-bottom: 4rem; }
+.video-row video { width: 100%; aspect-ratio: 9 / 16; background: #000; border: 1px solid var(--line); border-radius: 6px; }
 
 /* More work */
 .work-list { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
